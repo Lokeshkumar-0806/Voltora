@@ -10,7 +10,7 @@ export function StoreProvider({children}){
  function add(p,quantity=1){setCart(c=>({...c,[p.id]:Math.min(99,(c?.[p.id]||0)+quantity)}));setNotice(`${p.name} added to cart`)}
  function update(id,quantity){setCart(c=>{const next={...c};if(quantity<=0)delete next[id];else next[id]=Math.min(99,quantity);return next})}
  function placeOrder(){const order={id:`ORD-${Date.now()}`,date:new Date().toISOString(),items,total:subtotal,status:'Demo confirmed'};setOrders(o=>[order,...o]);setCart({});return order}
- function createRecord(type,label){const r={id:`VLT-${Date.now()}`,type,label,date:new Date().toISOString()};setRecords(o=>[r,...o]);return r}
+ function createRecord(type,label){const r={id:`ZMX-${Date.now()}`,type,label,date:new Date().toISOString()};setRecords(o=>[r,...o]);return r}
  function reset(){setCart({});setUser(null);setOrders([]);setRecords([]);setNotice('Demo data cleared')}
  return <StoreContext.Provider value={{items,count,subtotal,add,update,user,setUser,orders,records,placeOrder,createRecord,reset,notice,setNotice}}>{children}</StoreContext.Provider>
 }

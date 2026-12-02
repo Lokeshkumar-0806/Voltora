@@ -1,4 +1,4 @@
-# Voltora — complete frontend demo
+# Zimax — complete frontend demo
 
 Havells-inspired, fictional appliance storefront. React 18, JavaScript (JSX), CSS, React Router DOM v6, Vite. No TypeScript, backend, payment gateway, database server, SMS or live email.
 
